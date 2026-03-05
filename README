@@ -1,0 +1,35 @@
+ 
+
+< Ŀ > 
+1. SHW-M180S_Kernel.tar.gz   Ǳϴ.
+    (  SHW-M180S_Kernel.tar.gz   README    ֽϴ. )
+
+2. build_kernel.sh   ŵϴ.
+     $ ./build_kernel.sh
+
+
+<÷ >
+* ˸ * 
+  , ѱ Ͽ  õǾϴ. 
+ ѱ(SHW-M180S) ÷ ҽ (GT-P1000)  ٸ ҽ Ǿ ֽϴ. 
+
+1. ȵ̵ ¼ҽ ڵ带 ٿε ޽ϴ. 
+    :   - Android froyo 2.2 (android-cts-2.2_r2)
+     ( ٿε Ʈ : http://source.android.com )
+
+2. GT-P1000  ¼ҽ ڵ带 ٿε ޽ϴ. 
+    : GT-P1000_OpenSource.zip
+     ( ٿε Ʈ : http://opensource.samsung.com )
+
+     Ǯ, GT-P1000_Platform.tar.bz2  ֽϴ. 
+
+3. GT-P1000 Platform ¼ҽ ȵ̵ ¼ҽ ϴ.  
+
+4. SHW-M180S_Platform.tar.gz   Ǳϴ. 
+    (  SHW-M180S_Platform.tar.gz   README    ֽϴ. )
+
+5. SHW-M180S Platform ¼ҽ 3 ҽ ϴ. 
+
+6. build.sh   ŵϴ. 
+          $ ./build.sh user
+          $ ./build.sh eng
